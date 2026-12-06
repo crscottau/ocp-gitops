@@ -2,8 +2,6 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 
 resources:
-- ../../base
-- 99-control-plane-chrony-conf-override.yaml
 - idms-release-0.yaml
 - idms-operator-0.yaml
 - idms-operator-certified.yaml
