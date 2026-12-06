@@ -14,7 +14,7 @@ spec:
 #    directory:
 #      jsonnet: {}
 #      recurse: false
-    path: operators/cert-manager
+    path: operators/cert-manager-operator
     repoURL: https://github.com/crscottau/ocp-gitops.git
     targetRevision: HEAD
   syncPolicy:
