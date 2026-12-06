@@ -6,5 +6,4 @@ spec:
   imageTagMirrors:
     - mirrors:
         - utility.spenscot.ddns.net/quay/openshift-release-dev
-        - 'mirror.spenscot.ddns.net:8443/ocp4/openshift-release-dev'
       source: quay.io/openshift-release-dev
