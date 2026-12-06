@@ -3,7 +3,6 @@ kind: Kustomization
 
 resources:
 - ../../base
-- configmap-custom-ca.yaml
 - proxy-cluster.yaml
 
 patches:
@@ -16,3 +15,9 @@ patches:
 #  target:
 #    kind: "ValidatingAdmissionPolicy"
 #    name: cert-manager-certificate-policy
+
+configMapGenerator:
+  - name: custom-ca
+    files:
+      - ca-bundle.crt=ca.crt
+
