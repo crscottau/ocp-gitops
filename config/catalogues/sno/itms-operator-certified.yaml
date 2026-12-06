@@ -5,5 +5,5 @@ metadata:
 spec:
   imageTagMirrors:
     - mirrors:
-        - utility.spenscot.ddns.net/ghcr-io/cloudnative-pg
+        - utilityd.disc.spenscot.ddns.net/ghcr-io/cloudnative-pg
       source: ghcr.io/cloudnative-pg  

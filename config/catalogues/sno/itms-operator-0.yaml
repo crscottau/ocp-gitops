@@ -5,5 +5,5 @@ metadata:
 spec:
   imageTagMirrors:
     - mirrors:
-        - utility.spenscot.ddns.net/registry-redhat-io/redhat
+        - utilityd.disc.spenscot.ddns.net/registry-redhat-io/redhat
       source: registry.redhat.io/redhat

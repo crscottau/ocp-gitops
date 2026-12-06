@@ -5,8 +5,8 @@ metadata:
 spec:
   imageDigestMirrors:
     - mirrors:
-        - utility.spenscot.ddns.net/registry-connect-redhat-com
+        - utilityd.disc.spenscot.ddns.net/registry-connect-redhat-com
       source: registry.connect.redhat.com   
     - mirrors:
-        - utility.spenscot.ddns.net/ghcr-io/cloudnative-pg
+        - utilityd.disc.spenscot.ddns.net/ghcr-io/cloudnative-pg
       source: ghcr.io/cloudnative-pg  
