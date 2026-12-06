@@ -3,7 +3,7 @@ kind: Application
 metadata:
   annotations:
     argocd.argoproj.io/sync-wave: "10"
-  name: chrony-config
+  name: catalogues
   namespace: openshift-gitops
 spec:
   destination:
@@ -14,7 +14,7 @@ spec:
 #    directory:
 #      jsonnet: {}
 #      recurse: false
-    path: config/chrony
+    path: config/catalogues/sno
     repoURL: https://github.com/crscottau/ocp-gitops.git
     targetRevision: HEAD
   syncPolicy:
