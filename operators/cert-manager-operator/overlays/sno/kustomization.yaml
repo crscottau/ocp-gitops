@@ -14,6 +14,8 @@ patches:
 
 configMapGenerator:
   - name: custom-ca
+    namespace: openshift-config
     files:
       - ca-bundle.crt=ca.crt
-
+    options:
+      disableNameSuffixHash: true
