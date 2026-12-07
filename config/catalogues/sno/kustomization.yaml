@@ -6,6 +6,7 @@ resources:
 - idms-operator-0.yaml
 - idms-operator-connect.yaml
 - idms-operator-certified.yaml
+- idms-operator-community.yaml
 - itms-release-0.yaml
 - itms-operator-0.yaml
 - itms-operator-certified.yaml
