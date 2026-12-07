@@ -3,5 +3,5 @@ kind: Kustomization
 
 resources:
 - cnpg-system-ns.yaml
-- cnpg-sub.yaml
-- barman-cloud-plugin-manifest.yaml
+#- cnpg-sub.yaml
+#- barman-cloud-plugin-manifest.yaml
