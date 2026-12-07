@@ -1,0 +1,10 @@
+apiVersion: config.openshift.io/v1
+kind: ImageDigestMirrorSet
+metadata:
+  name: idms-operator-connect
+spec:
+  imageDigestMirrors:
+    - mirrors:
+        - utilityd.disc.spenscot.ddns.net/registry-redhat-connect-com/enterprisedb
+      source: registry.connect.redhat.com/enterprisedb
+
