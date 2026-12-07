@@ -9,7 +9,14 @@ rules:
       - customresourcedefinitions
     verbs:
       - get
-      - create      
+      - create
+  - apiGroups:
+    - ""
+    resources:
+    - serviceaccounts
+    verbs:
+    - get
+    - create
 ---
 kind: ClusterRoleBinding
 apiVersion: rbac.authorization.k8s.io/v1
