@@ -1,0 +1,62 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: Subscription
+metadata:
+  creationTimestamp: "2026-12-07T05:25:03Z"
+  generation: 1
+  labels:
+    operators.coreos.com/nfs-provisioner-operator.openshift-operators: ""
+  name: nfs-provisioner-operator
+  namespace: openshift-operators
+  resourceVersion: "273293"
+  uid: 66006737-9ddc-42ab-a370-8a028cf0d206
+spec:
+  channel: alpha
+  installPlanApproval: Automatic
+  name: nfs-provisioner-operator
+  source: community-operators
+  sourceNamespace: openshift-marketplace
+  startingCSV: nfs-provisioner-operator.v0.0.9
+status:
+  catalogHealth:
+  - catalogSourceRef:
+      apiVersion: operators.coreos.com/v1alpha1
+      kind: CatalogSource
+      name: certified-operators
+      namespace: openshift-marketplace
+      resourceVersion: "272638"
+      uid: 3b176b20-65ad-486e-abcd-690a75aa5c05
+    healthy: true
+    lastUpdated: "2026-12-07T05:25:11Z"
+  - catalogSourceRef:
+      apiVersion: operators.coreos.com/v1alpha1
+      kind: CatalogSource
+      name: community-operators
+      namespace: openshift-marketplace
+      resourceVersion: "272097"
+      uid: c0283f5e-1b9b-4ed4-9093-a7c64a62cfd8
+    healthy: true
+    lastUpdated: "2026-12-07T05:25:11Z"
+  - catalogSourceRef:
+      apiVersion: operators.coreos.com/v1alpha1
+      kind: CatalogSource
+      name: redhat-operators
+      namespace: openshift-marketplace
+      resourceVersion: "272102"
+      uid: 668e01e8-872a-4841-9da9-e9816fac28a1
+    healthy: true
+    lastUpdated: "2026-12-07T05:25:11Z"
+  conditions:
+  - lastTransitionTime: "2026-12-07T05:25:13Z"
+    message: all available catalogsources are healthy
+    reason: AllCatalogSourcesHealthy
+    status: "False"
+    type: CatalogSourcesUnhealthy
+  - message: 'Bundle image pull failed. Common causes: Missing ICSP (ppc64le/s390x/arm64),
+      auth failure, invalid image. Job will retry until timeout (~10 min), then auto-cleanup
+      and retry in ~5 min. Manual retry: in the CatalogSource namespace, run `kubectl
+      get jobs -l operatorframework.io/bundle-unpack-ref` and delete the specific
+      failing job.'
+    reason: UnpackingInProgress
+    status: "True"
+    type: BundleUnpacking
+  lastUpdated: "2026-12-07T05:25:13Z"
