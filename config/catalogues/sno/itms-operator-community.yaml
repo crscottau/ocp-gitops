@@ -1,7 +1,7 @@
 apiVersion: config.openshift.io/v1
 kind: ImageTagMirrorSet
 metadata:
-  name: itms-operator-certified
+  name: itms-operator-community
 spec:
   imageTagMirrors:
     - mirrors:
