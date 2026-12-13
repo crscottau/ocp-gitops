@@ -7,6 +7,5 @@ metadata:
 spec:
   plugins:
     - gitops-plugin
-#
-#    - networking-console-plugin
-#    - monitoring-plugin    
+    - networking-console-plugin
+    - monitoring-plugin    
