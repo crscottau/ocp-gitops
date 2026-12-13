@@ -1,0 +1,12 @@
+apiVersion: operator.openshift.io/v1
+kind: Console
+metadata:
+  name: cluster
+  annotations:
+    argocd.argoproj.io/sync-options: ServerSideApply=true,Prune=false,Delete=false
+spec:
+  plugins:
+    - gitops-plugin
+#
+#    - networking-console-plugin
+#    - monitoring-plugin    
