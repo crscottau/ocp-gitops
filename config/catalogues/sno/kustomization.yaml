@@ -10,6 +10,7 @@ resources:
 - itms-release-0.yaml
 - itms-operator-0.yaml
 - itms-operator-certified.yaml
+- itms-operator-community.yaml
 - itms-generic-0.yaml
 
 #patches:
