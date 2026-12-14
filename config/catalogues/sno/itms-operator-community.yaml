@@ -5,5 +5,5 @@ metadata:
 spec:
   imageTagMirrors:
     - mirrors:
-        - utilityd.disc.spenscot.ddns.net/qregistry-k8s-io/sig-storage
+        - utilityd.disc.spenscot.ddns.net/registry-k8s-io/sig-storage
       source: registry.k8s.io/sig-storage
