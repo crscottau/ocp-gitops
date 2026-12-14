@@ -5,6 +5,6 @@ metadata:
 spec:
   imageDigestMirrors:
     - mirrors:
-        - utilityd.disc.spenscot.ddns.net/registry-redhat-connect-com/enterprisedb
+        - utilityd.disc.spenscot.ddns.net/registry-connect-redhat-com/enterprisedb
       source: registry.connect.redhat.com/enterprisedb
-
+  
