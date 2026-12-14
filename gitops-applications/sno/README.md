@@ -13,7 +13,12 @@ oc apply -f /home/crscott/Documents/prog/openshift/ocp-gitops/operators/cert-man
 
 catalogues.yaml - Catalogue IDMS and ITMS
 cert-manager-operator.yaml
+general-config.yaml (might move this to a later wave, if something else updates the console plugins)
 
 ## sync-wave 20
+
+NFS provisioner
+
+## sync-wave 30
 
 cloudnative-pg.yaml - CNPG operator and Barman cloud plugin

@@ -1,0 +1,23 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  annotations:
+    argocd.argoproj.io/sync-wave: "20"
+  name: nfs-subdir-external-provisioner
+  namespace: openshift-gitops
+spec:
+  destination:
+    namespace: nfs-provisioner
+    server: https://kubernetes.default.svc
+  project: default
+  source:
+#    directory:
+#      jsonnet: {}
+#      recurse: false
+    path: operators/nfs-subdir-external-provisioner
+    repoURL: https://github.com/crscottau/ocp-gitops.git
+    targetRevision: HEAD
+  syncPolicy:
+    automated: {}
+    syncOptions:
+      - CreateNamespace=true
