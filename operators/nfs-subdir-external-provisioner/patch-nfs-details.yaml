@@ -1,0 +1,22 @@
+# patch_nfs_details.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: nfs-client-provisioner
+  name: nfs-client-provisioner
+spec:
+  template:
+    spec:
+      containers:
+        - name: nfs-client-provisioner
+          env:
+            - name: NFS_SERVER
+              value: utilityd.disc.spenscot.ddns.net
+            - name: NFS_PATH
+              value: /var/data/nfs
+      volumes:
+        - name: nfs-client-root
+          nfs:
+            server: utilityd.disc.spenscot.ddns.net
+            path: /var/data/nfs
