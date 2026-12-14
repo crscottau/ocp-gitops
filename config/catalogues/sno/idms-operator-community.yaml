@@ -7,6 +7,6 @@ spec:
     - mirrors:
       - utilityd.disc.spenscot.ddns.net/quay-io/community-operator-pipeline-prod
       source: quay.io/community-operator-pipeline-prod
-    - mirrors:
-        - utilityd.disc.spenscot.ddns.net/quay-io/jooholee
-      source: quay.io/jooholee      
+#    - mirrors:
+#        - utilityd.disc.spenscot.ddns.net/quay-io/jooholee
+#      source: quay.io/jooholee      
